@@ -76,16 +76,11 @@ export default function Hero() {
         <ShinyText text="Techfest 2026" color={theme === 'dark' ? '#9b9ba3' : '#6b6b70'} shineColor="#ff5b1f" speed={2.2} delay={2.5} shineWidth={30} />
       </p>
 
-      {/* ASTRA | YUGA, with a saffron bar for the "|". It sits on the baseline and is
-          cap height (0.73em in Mona Sans). The spaces around it also keep the words
-          apart for screen readers. */}
       <h1
         className="mt-[2svh] text-[clamp(2rem,min(11.5vw,14.5svh),9rem)] leading-[0.85] font-black tracking-[-0.035em] whitespace-nowrap"
         style={{ fontStretch: '115%' }}
       >
-        <DecryptedText text="ASTRA" {...TITLE_SCRAMBLE} />{' '}
-        <span aria-hidden="true" className="inline-block h-[0.73em] w-[0.08em] bg-saffron" />{' '}
-        <DecryptedText text="YUGA" {...TITLE_SCRAMBLE} />
+        <DecryptedText text="ASTRA" {...TITLE_SCRAMBLE} />
       </h1>
 
       <p className="mt-[3svh] max-w-md text-base text-muted sm:max-w-none sm:text-lg">
