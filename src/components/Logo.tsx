@@ -9,12 +9,12 @@ const SCRAMBLE = {
   scrambleColor: '#ff5b1f',
 } as const;
 
-// A saffron planet with an ink orbit, then the wordmark ASTRA in wide Hubot Sans.
+// A saffron planet with an ink orbit, then the wordmark ASTRA’27 in wide Hubot Sans.
 // The orbit is drawn twice so its front arc
 // passes over the planet.
 export default function Logo() {
   return (
-    <a href="/" className="group flex items-center gap-2" aria-label="Astra home">
+    <a href="/" className="group flex items-center gap-2" aria-label="Astra’27 home">
       <svg
         viewBox="0 0 24 24"
         aria-hidden="true"
@@ -31,7 +31,7 @@ export default function Logo() {
         className="font-logo text-[13px] font-extrabold tracking-[0.04em] whitespace-nowrap min-[360px]:text-[15px]"
         style={{ fontStretch: '125%' }}
       >
-        <DecryptedText text="ASTRA" {...SCRAMBLE} />
+        <DecryptedText text="ASTRA’27" {...SCRAMBLE} />
       </span>
     </a>
   );

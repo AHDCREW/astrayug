@@ -1,6 +1,6 @@
 // Single source of truth for event details. Change these and the whole page follows.
 
-export const FEST_NAME = 'Astra';
+export const FEST_NAME = 'Astra’27';
 
 // Bookings open at midnight IST on 5 December 2026.
 export const BOOKING_OPENS = new Date('2026-12-05T00:00:00+05:30');

@@ -80,7 +80,7 @@ export default function Hero() {
         className="mt-[2svh] text-[clamp(2rem,min(11.5vw,14.5svh),9rem)] leading-[0.85] font-black tracking-[-0.035em] whitespace-nowrap"
         style={{ fontStretch: '115%' }}
       >
-        <DecryptedText text="ASTRA" {...TITLE_SCRAMBLE} />
+        <DecryptedText text="ASTRA’27" {...TITLE_SCRAMBLE} />
       </h1>
 
       <p className="mt-[3svh] max-w-md text-base text-muted sm:max-w-none sm:text-lg">
