@@ -21,9 +21,9 @@ export function downloadIcs(): void {
   const ics = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Astrayuga//Countdown//EN',
+    'PRODID:-//Astra//Countdown//EN',
     'BEGIN:VEVENT',
-    `UID:bookings-${stamp(BOOKING_OPENS)}@astrayuga`,
+    `UID:bookings-${stamp(BOOKING_OPENS)}@astra`,
     `DTSTAMP:${stamp(new Date())}`,
     `DTSTART:${stamp(BOOKING_OPENS)}`,
     `DTEND:${stamp(end())}`,
@@ -44,7 +44,7 @@ export function downloadIcs(): void {
   const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
   const a = document.createElement('a');
   a.href = url;
-  a.download = 'astrayuga-bookings.ics';
+  a.download = 'astra-bookings.ics';
   a.click();
   URL.revokeObjectURL(url);
 }

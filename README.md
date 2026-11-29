@@ -1,6 +1,6 @@
-# Astrayuga — countdown
+# Astra — countdown
 
-Single-screen countdown page for the Astrayuga techfest. Bookings open **5 Dec 2026, 00:00 IST**.
+Single-screen countdown page for the Astra techfest. Bookings open **5 Dec 2026, 00:00 IST**.
 
 ```bash
 npm install
