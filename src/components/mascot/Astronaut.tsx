@@ -623,7 +623,7 @@ export default function Astronaut({ brain, onBoop, onHover, lite }: AstronautPro
 
       <group ref={head}>
         {/* helmet: shell open at the front, padded lining, bezel round the opening, and a
-            mission patch on the side: the Astra planet and its ring on navy, in a
+            mission patch on the side: the Astra’27 planet and its ring on navy, in a
             saffron border */}
         <group scale={HELMET}>
           <mesh rotation={[Math.PI / 2, 0, 0]} material={mats.shell}>
