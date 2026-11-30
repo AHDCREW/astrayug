@@ -108,7 +108,7 @@ export default function Hero() {
         ) : (
           <>
             <StarBorder as="a" href={googleCalendarUrl()} target="_blank" rel="noreferrer" {...CTA}>
-              Remind me on 5 Dec
+              Remind me on 4 Feb
             </StarBorder>
             <button
               type="button"

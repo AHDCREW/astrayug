@@ -1,6 +1,6 @@
 # Astra’27 — countdown
 
-Single-screen countdown page for the Astra’27 techfest. Bookings open **5 Dec 2026, 00:00 IST**.
+Single-screen countdown page for the Astra’27 techfest. Bookings open **4 Feb 2027, 00:00 IST**.
 
 ```bash
 npm install
