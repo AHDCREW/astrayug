@@ -2,8 +2,8 @@
 
 export const FEST_NAME = 'Astra’27';
 
-// Bookings open at midnight IST on 5 December 2026.
-export const BOOKING_OPENS = new Date('2026-12-05T00:00:00+05:30');
+// Bookings open at midnight IST on 4 February 2027.
+export const BOOKING_OPENS = new Date('2027-02-04T00:00:00+05:30');
 export const BOOKING_TIMEZONE = 'Asia/Kolkata';
 export const BOOKING_TIMEZONE_LABEL = 'IST';
 
